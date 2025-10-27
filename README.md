@@ -5,6 +5,7 @@
 ## 含まれるファイル
 - `.github/workflows/node-ci-reusable.yml` : 再利用可能ワークフロー本体（workflow_call）
 - `.github/workflows/ci.yml` : 呼び出し用の最小エントリ（同一リポ内での例）
+- `package.json` / `package-lock.json` / `src/index.js` : 動作確認用のミニマル Node プロジェクト
 
 ## 使い方（同一リポ内）
 `.github/workflows/ci.yml` の `uses:` が、同フォルダの `node-ci-reusable.yml` を参照します。
