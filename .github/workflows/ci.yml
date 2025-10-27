@@ -1,0 +1,21 @@
+name: Node CI
+
+on:
+  push:
+    branches:
+      - master
+      - main
+  pull_request:
+    branches:
+      - master
+      - main
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  node-ci:
+    uses: ./.github/workflows/node-ci-reusable.yml
+    with:
+      node-version: '20'
